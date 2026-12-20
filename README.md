@@ -8,7 +8,8 @@ An interactive Tableau dashboard analyzing Seattle Airbnb listings: average pric
 [View on Tableau Public](https://public.tableau.com/views/AirBnBFullProject_17977317000710/Dashboard1)
 
 ## Data Source
-Seattle Airbnb Open Data from Kaggle: [ADD KAGGLE LINK]
+Seattle Airbnb Open Data from Kaggle: [https://www.kaggle.com/datasets/alexanderfreberg/airbnb-listings-2016-dataset
+]
 
 ## Key Insights
 - Average nightly price rises with bedroom count, from about $96 (1 bed) to about $585 (6 beds).
